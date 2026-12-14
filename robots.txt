@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thedentalstudio.github.io/thedentalstudio/sitemap.xml
